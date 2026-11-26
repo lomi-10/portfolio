@@ -6,7 +6,7 @@ export const projects: Project[] = [
     title: 'CareLink: Rule-Based Matching & Verification Platform',
     role: 'Full-Stack & Mobile Developer (Capstone)',
     period: '2025 – 2026',
-    status: 'Completed',
+    status: 'Deployed',
     summary:
       'Cross-platform domestic helper recruitment platform developed in coordination with PESO Ormoc to digitalize manual logbook workflows.',
     highlights: [

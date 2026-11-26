@@ -1,4 +1,4 @@
-export type ProjectStatus = 'Completed' | 'In Development';
+export type ProjectStatus = 'Deployed' | 'In Development';
 
 export interface Project {
   id: string;
