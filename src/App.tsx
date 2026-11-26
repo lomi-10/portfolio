@@ -1,9 +1,13 @@
+import { Navbar } from './components/Navbar';
+import { Hero } from './components/Hero';
+
 export default function App() {
   return (
-    <main className="min-h-screen bg-neutral-950 text-neutral-100 flex items-center justify-center">
-      <h1 className="text-2xl font-semibold tracking-tight">
-        Portfolio setup ready.
-      </h1>
-    </main>
+    <div className="min-h-screen">
+      <Navbar />
+      <main>
+        <Hero />
+      </main>
+    </div>
   );
 }
