@@ -1,9 +1,10 @@
+import { Link } from 'react-router-dom';
 import { profile } from '../data/profile';
 
 const navLinks = [
-  { label: 'Projects', href: '#projects' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Projects', href: '/#projects' },
+  { label: 'Skills', href: '/#skills' },
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export function Navbar() {
@@ -13,12 +14,12 @@ export function Navbar() {
         aria-label="Primary Navigation"
         className="mx-auto flex max-w-4xl items-center justify-between px-6 py-4"
       >
-        <a
-          href="#"
+        <Link
+          to="/"
           className="text-sm font-semibold tracking-tight text-neutral-100 transition-colors hover:text-white"
         >
           {profile.name}
-        </a>
+        </Link>
 
         <ul className="flex items-center gap-6">
           {navLinks.map((link) => (

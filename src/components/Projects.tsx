@@ -1,4 +1,4 @@
-import { projects } from '../data/projects';
+import { projects } from '../data/projects/';
 import { ProjectCard } from './ProjectCard';
 
 export function Projects() {
@@ -14,7 +14,7 @@ export function Projects() {
         Selected web and mobile applications I have built.
       </p>
 
-      <div className="mt-8 grid gap-6">
+      <div className="mt-8 grid gap-5 sm:grid-cols-2">
         {projects.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}
