@@ -140,15 +140,14 @@ export function ProjectDetailPage() {
           </p>
 
           <div className="mt-4 overflow-hidden rounded-xl border border-neutral-800 bg-neutral-900">
-            <video
+            <iframe
               src={project.videoUrl}
-              controls
-              playsInline
-              preload="metadata"
-              className="aspect-video w-full bg-black"
-            >
-              Your browser does not support video playback.
-            </video>
+              title={`${project.title} Video Advertisement`}
+              allow="autoplay; fullscreen"
+              allowFullScreen
+              className="aspect-video w-full border-0"
+            />
+
           </div>
         </section>
       )}

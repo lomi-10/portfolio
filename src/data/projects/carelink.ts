@@ -28,10 +28,10 @@ export const carelink: Project = {
   repoUrl: 'https://github.com/lomi-10/carelink',
   liveUrl: 'https://carelink-ph.com',
   // Drop your CapCut video in public/projects/carelink/promo.mp4 OR paste a Cloudinary .mp4 URL here:
-  videoUrl: '/projects/carelink/promo.mp4',
+  videoUrl: 'https://drive.google.com/file/d/1fyxAK-bRY_0sOceqBJuNImfNvcTFK9gX/preview',
   previews: [
     {
-      title: 'Web Portal & Admin Dashboard',
+      title: 'Web Application Landing Page',
       caption: 'Desktop-tailored React Native web layout for PESO verification and management.',
       imageUrl: '/projects/carelink/preview-web.png',
       platform: 'Web',
